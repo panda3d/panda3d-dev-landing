@@ -10,7 +10,13 @@ The official installers are hosted on panda3d.org, but you can still download Pa
 pip install panda3d
 ```
 
-Alternatively, you can build Panda3D from source.  The code lives on GitHub at [github.com/panda3d/panda3d](https://github.com/panda3d/panda3d), and archives for specific versions can be found on the [Releases page](https://github.com/panda3d/panda3d/releases).  Follow the build instructions in the README.md file in the repository root.  The pre-built thirdparty archives that are normally available on panda3d.org can instead be built from source using the [panda3d-thirdparty](https://github.com/rdb/panda3d-thirdparty) repository.
+Alternatively, you can build Panda3D from source.  The code lives on GitHub at [github.com/panda3d/panda3d](https://github.com/panda3d/panda3d), and archives for specific versions can be found on the [Releases page](https://github.com/panda3d/panda3d/releases).  Follow the build instructions in the README.md file in the repository root.
+
+The thirdparty archives, necessary for building Panda3D from source on Windows and macOS, can now be downloaded from here:
+
+- https://github.com/panda3d/panda3d/releases/download/v1.10.16/panda3d-1.10.16-tools-mac.tar.gz
+- https://github.com/panda3d/panda3d/releases/download/v1.10.16/panda3d-1.10.16-tools-win64.zip
+- https://github.com/panda3d/panda3d/releases/download/v1.10.16/panda3d-1.10.16-tools-win32.zip
 
 ## Get help
 
