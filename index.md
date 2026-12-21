@@ -4,7 +4,7 @@ This landing page explains what to do while the official Panda3D website at **pa
 
 ## Install Panda3D
 
-The official installers are hosted on panda3d.org, but you can still download Panda3D with **pip**, since prebuilt wheels for Windows, macOS and Linux are hosted on PyPI:
+The official downloads for the latest release (1.10.16) are also available from [https://github.com/panda3d/panda3d/releases/tag/v1.10.16](https://github.com/panda3d/panda3d/releases/tag/v1.10.16).  Besides that, you can still download Panda3D with **pip**, since prebuilt wheels for Windows, macOS and Linux are hosted on PyPI:
 
 ```
 pip install panda3d
