@@ -20,4 +20,4 @@ Found a bug? Report it on the [GitHub issue tracker](https://github.com/panda3d/
 
 ## Read the documentation
 
-We are working on setting up a mirrored snapshot of the manual and API reference at [docs.panda3d.dev](https://docs.panda3d.dev/).
+There is a mirrored snapshot of the manual and API reference available at [docs.panda3d.dev](https://docs.panda3d.dev/).
